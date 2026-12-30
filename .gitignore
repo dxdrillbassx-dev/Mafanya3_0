@@ -1,4 +1,4 @@
-# .gitignore
+# Python
 __pycache__/
 *.pyc
 *.pyo
@@ -21,3 +21,12 @@ logs/
 # OS
 .DS_Store
 Thumbs.db
+
+# Ffmpeg (ставится отдельно, в репу не коммитить)
+ffmpeg.exe
+ffplay.exe
+ffprobe.exe
+
+# Рантайм-данные бота
+data/pinterest_history.json
+data/maintenance_status.json

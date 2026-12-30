@@ -8,7 +8,7 @@ import re
 from datetime import datetime
 
 from utils.aliases import get_aliases
-from utils.module_descriptions import get_message   # ← Главный импорт для сообщений
+from utils.messages import get_message   # ← Главный импорт для сообщений
 
 DATA_FILE = "data/custom_roles.json"
 

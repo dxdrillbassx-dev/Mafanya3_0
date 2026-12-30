@@ -6,7 +6,7 @@ import random
 import textwrap
 import os
 
-from utils.module_descriptions import get_message   # ← Главный импорт
+from utils.messages import get_message  # ← Главный импорт
 
 
 class MusicCoverGenerator:

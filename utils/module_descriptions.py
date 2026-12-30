@@ -18,8 +18,3 @@ MODULE_DESCRIPTIONS = {
     "audio": "Музыкальный плеер",
     "audio_files": "Воспроизведение аудиофайлов из чата",
 }
-
-# Простая заглушка, чтобы не было RuntimeWarning
-def get_message(section: str, key: str, default: str = "", **kwargs):
-    """Если нужно — используй из bot.py"""
-    return default

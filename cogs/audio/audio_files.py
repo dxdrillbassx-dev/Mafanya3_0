@@ -5,7 +5,7 @@ import asyncio
 import os
 
 from utils.aliases import get_aliases
-from utils.module_descriptions import get_message
+from utils.messages import get_message
 
 
 class AudioFiles(commands.Cog):

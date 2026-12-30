@@ -4,7 +4,7 @@ from discord.ext import commands
 import os
 import json
 
-from utils.module_descriptions import get_message   # ← Главный импорт
+from utils.messages import get_message   # ← Главный импорт
 
 # Глобальные переменные
 maintenance_mode = False      # Обычный режим (кроме owner)

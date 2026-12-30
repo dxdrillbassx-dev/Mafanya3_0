@@ -9,7 +9,7 @@ import json
 from datetime import datetime
 
 from utils.aliases import get_aliases
-from utils.module_descriptions import get_message   # ← Главный импорт
+from utils.messages import get_message   # ← Главный импорт
 
 
 class ForzaTelemetry(commands.Cog):

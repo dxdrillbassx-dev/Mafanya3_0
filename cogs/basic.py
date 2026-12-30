@@ -3,7 +3,7 @@ import discord
 import datetime
 from discord.ext import commands
 from utils.aliases import get_aliases
-from utils.module_descriptions import get_message  # ← главный импорт
+from utils.messages import get_message  # ← главный импорт
 
 
 class Basic(commands.Cog):

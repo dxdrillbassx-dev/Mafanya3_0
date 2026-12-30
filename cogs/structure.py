@@ -1,10 +1,10 @@
 # cogs/structure.py
 import discord
 from discord.ext import commands
-from launcher.structure import get_project_structure
+from utils.structure import get_project_structure
 
 from utils.aliases import get_aliases
-from utils.module_descriptions import get_message   # ← Главный импорт
+from utils.messages import get_message   # ← Главный импорт
 
 
 class ProjectStructure(commands.Cog):

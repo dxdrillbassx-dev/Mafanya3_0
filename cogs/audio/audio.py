@@ -9,7 +9,7 @@ import os
 import sys
 
 from utils.aliases import get_aliases
-from utils.module_descriptions import get_message
+from utils.messages import get_message
 
 sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 from utils.music_cover import MusicCoverGenerator

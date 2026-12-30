@@ -9,7 +9,7 @@ import torch
 import soundfile as sf
 
 from utils.aliases import get_aliases
-from utils.module_descriptions import get_message   # ← Главный импорт
+from utils.messages import get_message   # ← Главный импорт
 
 
 class VoiceAI(commands.Cog):
